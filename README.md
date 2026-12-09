@@ -4,9 +4,12 @@ Laboratorium jaringan visual berbasis browser yang dirancang khusus untuk siswa 
 
 Aplikasi ini berjalan **sepenuhnya offline**, tanpa perlu instalasi, backend, pendaftaran akun, maupun dependensi eksternal.
 
-| Online Documentation |
-|:---|
-[Documentation Webpage](https://ringgadev.github.io/NetTracer-Network-Simulation-for-School/dokumentasi.html)
+| Halaman Online | Tautan |
+| :--- | :--- |
+| 🏠 **Beranda** | [ringgadev.github.io/NetTracer-Network-Simulation-for-School](https://ringgadev.github.io/NetTracer-Network-Simulation-for-School/) |
+| 🧪 **Simulasi** | [Buka aplikasi simulasi](https://ringgadev.github.io/NetTracer-Network-Simulation-for-School/simulasi.html) |
+| 📘 **Dokumentasi** | [Documentation Webpage](https://ringgadev.github.io/NetTracer-Network-Simulation-for-School/dokumentasi.html) |
+| 👩‍🏫 **Panduan Guru** | [Panduan untuk pengajar](https://ringgadev.github.io/NetTracer-Network-Simulation-for-School/panduan-guru.html) |
 
 ---
 
@@ -14,7 +17,8 @@ Aplikasi ini berjalan **sepenuhnya offline**, tanpa perlu instalasi, backend, pe
 
 | Berkas | Fungsi |
 | :--- | :--- |
-| `index.html` | Aplikasi simulasi lengkap (HTML + CSS + JavaScript + ikon SVG). |
+| `index.html` | **Beranda / landing page** — pengantar, ringkasan fitur, dan navigasi ke seluruh halaman. |
+| `simulasi.html` | Aplikasi simulasi lengkap (HTML + CSS + JavaScript + ikon SVG). |
 | `panduan-guru.html` | Panduan lengkap untuk pengajar (antarmuka, skenario, rubrik, kustomisasi). |
 | `dokumentasi.html` | Dokumentasi ringkas dalam format halaman web, merangkum isi README ini. |
 | `README.md` | Ringkasan repositori dan dokumentasi utama (file ini). |
@@ -24,10 +28,13 @@ Aplikasi ini berjalan **sepenuhnya offline**, tanpa perlu instalasi, backend, pe
 ## 🚀 Cara Menjalankan
 
 1. **Unduh atau salin** folder proyek ini ke komputer Anda.
-2. **Klik dua kali** file `index.html` menggunakan browser modern (Chrome, Edge, atau Firefox).
-3. **Spesifikasi Layar:** Minimal lebar 1024px (sangat optimal pada resolusi 1366px atau lebih).
-4. **Tanpa Koneksi:** Tidak memerlukan internet ataupun server lokal.
+2. **Klik dua kali** file `index.html` untuk membuka beranda, lalu pilih **Buka Simulasi**.
+3. **Alternatif langsung:** buka `simulasi.html` menggunakan browser modern (Chrome, Edge, atau Firefox).
+4. **Spesifikasi Layar:** Minimal lebar 1024px (sangat optimal pada resolusi 1366px atau lebih).
+5. **Tanpa Koneksi:** Tidak memerlukan internet ataupun server lokal.
 
+> 🏠 **Beranda** (`index.html`) adalah pintu masuk utama yang menampilkan pengantar dan navigasi ke Simulasi, Dokumentasi, serta Panduan Guru.
+>
 > 📄 **Versi web:** buka `dokumentasi.html` untuk membaca ringkasan README ini dalam format halaman dokumentasi, lengkap dengan tombol menuju aplikasi simulasi.
 
 ---
@@ -97,7 +104,7 @@ Buka berkas **`panduan-guru.html`** untuk panduan mengajar yang komprehensif, me
 
 ## 🛠️ Panduan Kustomisasi
 
-Semua modifikasi dapat dilakukan langsung pada berkas `index.html` tanpa memerlukan proses *build step*. Berikut adalah titik edit utamanya:
+Semua modifikasi dapat dilakukan langsung pada berkas `simulasi.html` tanpa memerlukan proses *build step*. Berikut adalah titik edit utamanya:
 
 * `const STRINGS` — Mengubah label antarmuka (UI) dan pesan notifikasi.
 * `const SCENARIOS` — Mengubah atau menambahkan data skenario bawaan.

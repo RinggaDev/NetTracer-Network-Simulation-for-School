@@ -793,7 +793,7 @@ details .detail-body p:last-child { margin-bottom: 0; }
   <div class="hero-inner">
     <p class="hero-kicker">Panduan Guru &amp; Tim Pengajar · Edisi 28 Oktober 2026</p>
     <h1>Simulasi Jaringan <span>Panduan Lengkap</span></h1>
-    <p class="hero-lead">Dokumen operasional untuk menjalankan, mengajar, menilai, dan menyesuaikan simulasi jaringan berbasis browser untuk siswa SMA/SMK kelas X. Semua nilai bawaan, aturan validasi, skenario, dan perilaku aplikasi dijelaskan berdasarkan implementasi <b>index.html</b>.</p>
+    <p class="hero-lead">Dokumen operasional untuk menjalankan, mengajar, menilai, dan menyesuaikan simulasi jaringan berbasis browser untuk siswa SMA/SMK kelas X. Semua nilai bawaan, aturan validasi, skenario, dan perilaku aplikasi dijelaskan berdasarkan implementasi <b>simulasi.html</b>.</p>
     <div class="hero-badges">
       <span class="badge">Satu file HTML</span>
       <span class="badge">Tanpa instalasi</span>
@@ -802,7 +802,8 @@ details .detail-body p:last-child { margin-bottom: 0; }
       <span class="badge">Tanpa backend</span>
     </div>
     <div class="hero-meta">
-      <span><b>Aplikasi:</b> index.html</span>
+      <span><b>Aplikasi:</b> simulasi.html</span>
+      <span><b>Beranda:</b> index.html</span>
       <span><b>Panduan:</b> panduan-guru.html</span>
       <span><b>Versi:</b> 1.0</span>
     </div>
@@ -827,6 +828,8 @@ details .detail-body p:last-child { margin-bottom: 0; }
     <div class="toc-card">
       <p class="toc-title">Daftar Isi</p>
       <nav>
+        <a href="index.html">← Beranda</a>
+        <a href="simulasi.html">Buka Simulasi</a>
         <a href="#mulai-cepat">Mulai cepat</a>
         <a href="#ringkasan">1. Ringkasan &amp; cakupan</a>
         <a href="#menjalankan">2. Menjalankan aplikasi</a>
@@ -862,7 +865,7 @@ details .detail-body p:last-child { margin-bottom: 0; }
         <div class="quick-card">
           <div class="qno">1</div>
           <h4>Buka aplikasi</h4>
-          <p>Klik dua kali <code>index.html</code>. Gunakan Chrome, Edge, atau Firefox.</p>
+          <p>Klik dua kali <code>simulasi.html</code>. Gunakan Chrome, Edge, atau Firefox.</p>
         </div>
         <div class="quick-card">
           <div class="qno">2</div>
@@ -887,8 +890,8 @@ details .detail-body p:last-child { margin-bottom: 0; }
 
       <h3>Sebelum masuk kelas</h3>
       <ul class="checklist">
-        <li>Pastikan folder berisi <code>index.html</code> dan <code>panduan-guru.html</code>.</li>
-        <li>Uji buka <code>index.html</code> di browser yang akan dipakai siswa.</li>
+        <li>Pastikan folder berisi <code>index.html</code>, <code>simulasi.html</code>, dan <code>panduan-guru.html</code>.</li>
+        <li>Uji buka <code>simulasi.html</code> di browser yang akan dipakai siswa.</li>
         <li>Muat kedua skenario dan jalankan satu simulasi untuk memastikan tampilan normal.</li>
         <li>Siapkan proyektor; aplikasi nyaman pada lebar 1366 px atau lebih.</li>
         <li>Ingat: tidak ada penyimpanan otomatis. Jangan menutup tab sebelum pekerjaan siswa selesai.</li>
@@ -968,7 +971,8 @@ details .detail-body p:last-child { margin-bottom: 0; }
         <table>
           <thead><tr><th>Berkas</th><th>Fungsi</th><th>Perlu diubah?</th></tr></thead>
           <tbody>
-            <tr><td class="mono">index.html</td><td>Aplikasi simulasi lengkap (HTML + CSS + JS + ikon SVG).</td><td>Tidak, kecuali ingin kustomisasi.</td></tr>
+            <tr><td class="mono">index.html</td><td>Beranda atau landing page: pengantar dan navigasi ke seluruh halaman.</td><td>Tidak.</td></tr>
+            <tr><td class="mono">simulasi.html</td><td>Aplikasi simulasi lengkap (HTML + CSS + JS + ikon SVG).</td><td>Tidak, kecuali ingin kustomisasi.</td></tr>
             <tr><td class="mono">panduan-guru.html</td><td>Dokumen ini.</td><td>Boleh dicetak atau disimpan sebagai PDF.</td></tr>
             <tr><td class="mono">README.md</td><td>Petunjuk singkat repositori dan tautan ke panduan.</td><td>Tidak.</td></tr>
           </tbody>
@@ -994,15 +998,15 @@ details .detail-body p:last-child { margin-bottom: 0; }
             <tr><td>Layar</td><td>Lebar minimal 1024 px</td><td>Optimal 1366 px atau lebih.</td></tr>
             <tr><td>Internet</td><td>Tidak diperlukan</td><td>Tidak ada permintaan ke server luar.</td></tr>
             <tr><td>Instalasi</td><td>Tidak ada</td><td>Cukup buka file HTML.</td></tr>
-            <tr><td>Penyimpanan</td><td>Berkas <code>index.html</code> (± 90 KB)</td><td>Mudah dikirim lewat USB, LMS, atau LAN.</td></tr>
+            <tr><td>Penyimpanan</td><td>Berkas <code>simulasi.html</code> (± 90 KB)</td><td>Mudah dikirim lewat USB, LMS, atau LAN.</td></tr>
           </tbody>
         </table>
       </div>
 
       <h3>Langkah membuka</h3>
       <ol class="steps">
-        <li>Ekstrak atau salin folder yang berisi <code>index.html</code> ke komputer.</li>
-        <li>Klik dua kali <code>index.html</code>. Browser default akan membukanya sebagai <code>file:///...</code>.</li>
+        <li>Ekstrak atau salin folder yang berisi <code>simulasi.html</code> ke komputer.</li>
+        <li>Klik dua kali <code>simulasi.html</code>. Browser default akan membukanya sebagai <code>file:///...</code>.</li>
         <li>Jika terbuka di editor teks, klik kanan → <b>Open with</b> → Chrome/Edge/Firefox.</li>
         <li>Pastikan kanvas, panel kanan, dan toolbar tampil. Aplikasi siap dipakai.</li>
       </ol>
@@ -1016,7 +1020,7 @@ details .detail-body p:last-child { margin-bottom: 0; }
         <div class="box">
           <h4>Paling sederhana</h4>
           <ul>
-            <li>Kirim satu file <code>index.html</code> melalui Google Classroom, Teams, atau LMS.</li>
+            <li>Kirim satu file <code>simulasi.html</code> melalui Google Classroom, Teams, atau LMS.</li>
             <li>Siswa mengunduh, lalu membukanya di browser.</li>
             <li>Panduan guru tidak perlu dibagikan ke siswa.</li>
           </ul>
@@ -1874,7 +1878,7 @@ details .detail-body p:last-child { margin-bottom: 0; }
         </div>
       </div>
 
-      <p class="lead">Seluruh aplikasi berada dalam <code>index.html</code>. Tidak ada bundler, npm, atau server. Cukup edit dengan editor teks (VS Code, Notepad++, Sublime Text), simpan sebagai <b>UTF-8</b>, lalu muat ulang browser dengan <kbd>Ctrl</kbd> + <kbd>F5</kbd>.</p>
+      <p class="lead">Seluruh aplikasi berada dalam <code>simulasi.html</code>. Tidak ada bundler, npm, atau server. Cukup edit dengan editor teks (VS Code, Notepad++, Sublime Text), simpan sebagai <b>UTF-8</b>, lalu muat ulang browser dengan <kbd>Ctrl</kbd> + <kbd>F5</kbd>.</p>
 
       <div class="warn">
         <b>Selalu buat cadangan</b> (<code>index.backup.html</code>) sebelum mengedit. Satu tanda kurung yang hilang dapat membuat seluruh aplikasi kosong. Uji di browser setelah setiap perubahan besar.
@@ -1883,7 +1887,7 @@ details .detail-body p:last-child { margin-bottom: 0; }
       <h3>Peta titik edit</h3>
       <div class="table-wrap">
         <table>
-          <thead><tr><th>Yang ingin diubah</th><th>Cari di index.html</th><th>Perkiraan baris (v1.0)</th></tr></thead>
+          <thead><tr><th>Yang ingin diubah</th><th>Cari di simulasi.html</th><th>Perkiraan baris (v1.0)</th></tr></thead>
           <tbody>
             <tr><td>Warna, font, ukuran dasar</td><td><code>:root {</code></td><td class="mono">± 26</td></tr>
             <tr><td>Judul header dan subjudul</td><td><code>&lt;h1&gt;Simulasi Jaringan&lt;/h1&gt;</code></td><td class="mono">± 1056</td></tr>
@@ -2035,8 +2039,8 @@ details .detail-body p:last-child { margin-bottom: 0; }
 
       <h3>Checklist serah terima ke kelas</h3>
       <ul class="checklist">
-        <li>Folder berisi <code>index.html</code>, <code>panduan-guru.html</code>, dan <code>README.md</code>.</li>
-        <li><code>index.html</code> terbuka di Chrome/Edge/Firefox tanpa error konsol.</li>
+        <li>Folder berisi <code>index.html</code>, <code>simulasi.html</code>, <code>panduan-guru.html</code>, dan <code>README.md</code>.</li>
+        <li><code>simulasi.html</code> terbuka di Chrome/Edge/Firefox tanpa error konsol.</li>
         <li>Palet menampilkan <b>8 kartu perangkat</b>.</li>
         <li>Muat <b>Lab Komputer Sekolah</b>: 8 perangkat, 7 tautan, validasi <b>7/7</b> dan IP <b>2/2</b>.</li>
         <li>Simulasi PC-01 → Internet berhasil, <b>4 perangkat</b>, ringkasan “Melewati 4 perangkat.”</li>
@@ -2118,7 +2122,7 @@ details .detail-body p:last-child { margin-bottom: 0; }
         <table>
           <thead><tr><th>Aspek</th><th>Implementasi</th></tr></thead>
           <tbody>
-            <tr><td>Berkas</td><td>Satu <code>index.html</code> berisi HTML, CSS, JavaScript modul, dan ikon SVG inline.</td></tr>
+            <tr><td>Berkas</td><td>Satu <code>simulasi.html</code> berisi HTML, CSS, JavaScript modul, dan ikon SVG inline.</td></tr>
             <tr><td>Ukuran</td><td>± 90 KB (di bawah target 200 KB).</td></tr>
             <tr><td>Dependensi</td><td>Tidak ada. Tanpa framework, CDN, font eksternal, atau gambar eksternal.</td></tr>
             <tr><td>Build</td><td>Tidak ada. Edit → simpan → refresh.</td></tr>
@@ -2170,7 +2174,7 @@ details .detail-body p:last-child { margin-bottom: 0; }
 
       <h3>Catatan pemeliharaan</h3>
       <ul>
-        <li><b>Sumber kebenaran perilaku</b> adalah <code>index.html</code> versi ini. Dokumen spesifikasi menjelaskan maksud desain; jika berbeda, ikuti implementasi dan catat penyimpangan (misalnya AP pada Skenario 2).</li>
+        <li><b>Sumber kebenaran perilaku</b> adalah <code>simulasi.html</code> versi ini. Dokumen spesifikasi menjelaskan maksud desain; jika berbeda, ikuti implementasi dan catat penyimpangan (misalnya AP pada Skenario 2).</li>
         <li><b>Jika mengubah aturan wajib</b>, perbarui angka 7/7 di panduan, rubrik, checklist, dan komunikasi ke siswa.</li>
         <li><b>Jika mengubah skenario</b>, perbarui tabel perangkat/tautan dan hasil yang diharapkan di bagian 7.</li>
         <li><b>Jika mengubah teks narasi</b>, perbarui tabel pola narasi di bagian 9.</li>
